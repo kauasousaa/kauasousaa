@@ -1,3 +1,7 @@
+<p align="center">
+  <strong>Português</strong> · <a href="./README.en.md">English</a>
+</p>
+
 <div align="center">
 
 <picture>
@@ -88,8 +92,6 @@ Nos repositórios, o trabalho cobre o ciclo completo: interface, API, regra de n
 </picture>
 
 </div>
-
-Os cards acima são SVGs deste repositório. Uma Action redesenha estatísticas, linguagens, calendário e a cobra todo dia, sem depender de servidor de terceiros.
 
 ### Contato
 
