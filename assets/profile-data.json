@@ -1,14 +1,13 @@
 {
-  "generated_at": "2026-12-26",
+  "generated_at": "2026-12-27",
   "total": 287,
-  "public_repos": 15,
+  "public_repos": 11,
   "languages": {
     "JavaScript": 167433,
-    "HTML": 96129,
-    "CSS": 122850,
-    "TypeScript": 212456,
-    "Java": 835773,
-    "PowerShell": 75,
+    "HTML": 95330,
+    "CSS": 89638,
+    "Java": 521536,
+    "TypeScript": 70791,
     "C#": 26744
   }
 }
